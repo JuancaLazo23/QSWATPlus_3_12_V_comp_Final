@@ -11,8 +11,9 @@
 [general]
 name=QSWATPlus3_12
 qgisMinimumVersion=3.34.6
+qgisMaximumVersion=3.99
 description=Create SWAT+ inputs
-version=2.5.4
+version=3.0.7
 author=Chris George
 email=cgeorge@tamu.edu
 
